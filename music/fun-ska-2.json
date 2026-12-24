@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and festive instrumental track driven by a powerful Latin brass section featuring trumpets playing catchy fanfares over an infectious cumbia rhythm. The groove is established by lively percussion including congas and güiro, anchored by a solid bassline and accordion chords that add harmonic texture. The song features dynamic shifts between full-band melodic statements led by the horns and more stripped-back rhythmic sections with call-and-response between different instrumental layers. A brief breakdown introduces a playful keyboard melody before building back to a high-energy finale with layered horn lines and driving percussion.",
+ "seed": 7002,
+ "lyrics": "[Instrumental]",
+ "bpm": 160,
+ "duration": 80.0,
+ "keyscale": "D minor",
+ "timesignature": "4",
+ "vocal_language": "id",
+ "lm_seed": 2724970123,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

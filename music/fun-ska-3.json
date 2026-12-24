@@ -1,0 +1,18 @@
+{
+ "caption": "An explosive burst of high-energy ska-punk kicks off with a powerful brass fanfare featuring trumpets playing catchy, staccato melodies over driving power chords from an electric guitar. A punchy bassline and fast-paced drumming establish an infectious, danceable groove. The arrangement is dense and celebratory, feeling like a classic anime opening theme or video game music. The track transitions into a brief melodic bridge before returning to its main energetic theme and eventually fades out on the core instrumental loop.",
+ "seed": 7003,
+ "lyrics": "[Instrumental]",
+ "bpm": 160,
+ "duration": 80.0,
+ "keyscale": "D major",
+ "timesignature": "4",
+ "vocal_language": "zh",
+ "lm_seed": 2796401465,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

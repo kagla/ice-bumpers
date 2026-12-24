@@ -1,0 +1,18 @@
+{
+ "caption": "An upbeat and playful instrumental piece driven by a lively accordion melody and a bouncy tuba bassline, characteristic of polka or klezmer music. A nimble clarinet weaves in and out with counter-melodies and trills, while a simple drum kit provides a steady, driving rhythm. The arrangement is energetic and festive, with a clean, bright production that highlights the interplay between the various instruments, creating a sound reminiscent of a spirited European street festival or a circus theme.",
+ "seed": 1111,
+ "lyrics": "[Instrumental]",
+ "bpm": 150,
+ "duration": 80.0,
+ "keyscale": "D minor",
+ "timesignature": "4",
+ "vocal_language": "zh",
+ "lm_seed": 1230322475,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

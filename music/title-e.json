@@ -1,0 +1,18 @@
+{
+ "caption": "A cheerful and whimsical instrumental piece driven by a bright, plucky ukulele playing a catchy, looping melody. A simple, round bass line provides a gentle harmonic foundation, while light, shuffling percussion, possibly a shaker or brushes, maintains a steady, relaxed rhythm. The arrangement is clean and light, with a consistently pleasant and carefree mood, making it feel like background music for a children's program or a cozy video game.",
+ "seed": 777,
+ "lyrics": "[Instrumental]",
+ "bpm": 116,
+ "duration": 75.0,
+ "keyscale": "A major",
+ "timesignature": "4",
+ "vocal_language": "he",
+ "lm_seed": 891030054,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

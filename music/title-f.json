@@ -1,0 +1,18 @@
+{
+ "caption": "A bright and cheerful instrumental track driven by a playful glockenspiel melody that establishes an immediate sense of innocence and optimism. A simple shaker provides a steady rhythmic pulse before being joined by light acoustic guitar strumming and a clean bassline to form a full but uncluttered arrangement. The piece builds with layered melodic lines creating a whimsical, almost childlike atmosphere reminiscent of children's music or upbeat video game soundtracks. A brief bridge section introduces more active percussion like woodblocks and tambourines, adding dynamic variation before returning to the main theme for a concise and happy conclusion.",
+ "seed": 6,
+ "lyrics": "[Instrumental]",
+ "bpm": 100,
+ "duration": 75.0,
+ "keyscale": "G major",
+ "timesignature": "4",
+ "vocal_language": "uk",
+ "lm_seed": 4278914970,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

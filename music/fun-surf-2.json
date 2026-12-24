@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and driving surf rock instrumental. The track is built around a twangy, reverb-drenched electric guitar playing a catchy, repeating riff, underpinned by a solid, grooving bassline and a punchy acoustic drum kit. The arrangement is punctuated by bright, percussive woodblock hits that introduce the main theme. The song maintains a high-energy, upbeat tempo throughout, with dynamic shifts into more intense sections featuring crashing cymbals and a brief, powerful drum fill before returning to the main infectious groove.",
+ "seed": 6822,
+ "lyrics": "[Instrumental]",
+ "bpm": 166,
+ "duration": 80.0,
+ "keyscale": "F# major",
+ "timesignature": "4",
+ "vocal_language": "az",
+ "lm_seed": 1187557351,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

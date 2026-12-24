@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and upbeat instrumental surf rock track driven by a twangy, reverb-drenched lead guitar playing a catchy, memorable riff. A solid rhythm section of a punchy bass guitar and a driving acoustic drum kit provides a powerful, straightforward groove. The arrangement is layered with a subtle organ pad that adds harmonic depth in the background. The song maintains a high-energy, fun, and retro vibe throughout, with a brief structural shift before returning to the main infectious theme and ending on a final, ringing chord.",
+ "seed": 7733,
+ "lyrics": "[Instrumental]",
+ "bpm": 166,
+ "duration": 80.0,
+ "keyscale": "C major",
+ "timesignature": "4",
+ "vocal_language": "en",
+ "lm_seed": 1777208021,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

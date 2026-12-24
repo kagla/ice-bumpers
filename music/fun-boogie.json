@@ -1,0 +1,18 @@
+{
+ "caption": "An explosive, high-energy instrumental track driven by a boogie-woogie piano and a relentless walking bassline. The arrangement is pure vintage rock and roll, featuring a twangy electric guitar playing rhythmic chords and a lively swing drum beat. A prominent, honking saxophone carries the main melody with energetic, riff-based phrases. The track maintains a consistently upbeat and fun mood, cycling through its main theme with slight variations and instrumental breaks before coming to an abrupt, powerful stop.",
+ "seed": 1074,
+ "lyrics": "[Instrumental]",
+ "bpm": 172,
+ "duration": 80.0,
+ "keyscale": "G major",
+ "timesignature": "4",
+ "vocal_language": "az",
+ "lm_seed": 106035734,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

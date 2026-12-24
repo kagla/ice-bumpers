@@ -1,0 +1,18 @@
+{
+ "caption": "A bright and cheerful instrumental track driven by a catchy ukulele melody and a whistled tune. The arrangement begins simply with the ukulele and whistle, then quickly builds with the entrance of a full, upbeat rhythm section including a simple bassline, a steady drum kit, and prominent hand claps. The overall mood is relentlessly positive and playful, with a clean, polished production that makes it feel lighthearted and optimistic. The track maintains its high energy throughout, concluding with a final, decisive chord.",
+ "seed": 1148,
+ "lyrics": "[Instrumental]",
+ "bpm": 140,
+ "duration": 80.0,
+ "keyscale": "C major",
+ "timesignature": "4",
+ "vocal_language": "ko",
+ "lm_seed": 726573996,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

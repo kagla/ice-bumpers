@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic chiptune track driven by bright, arpeggiated square-wave synth leads that evoke classic video game soundtracks. A punchy electronic drum machine provides an upbeat four-on-the-floor rhythm with crisp hi-hats and snare hits. The arrangement is layered with multiple melodic synth lines creating catchy harmonies over a driving digital bassline. The structure features dynamic shifts between full-energy sections and brief breakdowns where elements drop out to build tension before slamming back into the main groove. The overall mood is joyful, nostalgic, and propulsive.",
+ "seed": 1185,
+ "lyrics": "[Instrumental]",
+ "bpm": 168,
+ "duration": 80.0,
+ "keyscale": "B♭ major",
+ "timesignature": "4",
+ "vocal_language": "zh",
+ "lm_seed": 3357433160,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

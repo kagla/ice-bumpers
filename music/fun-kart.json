@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic chiptune track driven by bright, punchy FM synthesis reminiscent of 16-bit video game consoles like the Sega Genesis. The arrangement is built on layers of synthesized sounds, including staccato synth brass stabs playing catchy melodies over fast-paced arpeggiated chord progressions. A funky, sequenced synth bassline provides a solid rhythmic foundation alongside a crisp electronic drum machine beat with prominent digital snares and hi-hats. The song cycles through various melodic sections with high energy before transitioning into brief breakdowns that introduce new harmonic ideas or motifs, maintaining a playful and relentlessly upbeat mood throughout its short runtime.",
+ "seed": 1037,
+ "lyrics": "[Instrumental]",
+ "bpm": 158,
+ "duration": 80.0,
+ "keyscale": "F minor",
+ "timesignature": "4",
+ "vocal_language": "zh",
+ "lm_seed": 637429854,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

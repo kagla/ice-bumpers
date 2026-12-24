@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and festive instrumental Latin track driven by a powerful brass section featuring trumpets playing catchy melodic hooks over an infectious cumbia rhythm. The groove is established by lively percussion including congas and güiro, anchored by a prominent bassline and piano chords providing harmonic texture. The arrangement features dynamic interplay between the full horn ensemble and spirited trumpet solos with call-and-response patterns. A brief breakdown shifts focus to the rhythm before rebuilding into a final triumphant chord followed by a surprising sustained synth note at the very end.",
+ "seed": 1000,
+ "lyrics": "[Instrumental]",
+ "bpm": 164,
+ "duration": 80.0,
+ "keyscale": "A minor",
+ "timesignature": "4",
+ "vocal_language": "he",
+ "lm_seed": 2905413900,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

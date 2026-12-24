@@ -1,0 +1,18 @@
+{
+ "caption": "A bright and cheerful instrumental piece driven by a synthesized orchestra with a distinct video game music aesthetic. The arrangement features a bouncy, march-like rhythm with a tuba providing a simple oom-pah bassline, while synthesized brass and woodwind instruments carry the catchy, fanfare-like main melody. The track follows a clear structure with an introductory theme, a contrasting middle section with a slightly different harmonic progression and melodic texture, and a return to the main theme before a concise ending. The overall mood is playful, upbeat, and reminiscent of a theme from a classic, happy video game.",
+ "seed": 1333,
+ "lyrics": "[Instrumental]",
+ "bpm": 126,
+ "duration": 80.0,
+ "keyscale": "F major",
+ "timesignature": "4",
+ "vocal_language": "la",
+ "lm_seed": 4039774609,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

@@ -1,0 +1,18 @@
+{
+ "caption": "An upbeat and festive instrumental track driven by a bright, synthesized accordion playing a catchy, bouncy melody. The rhythm section consists of a simple, driving drum machine beat and a clean synth bass providing a solid foundation. The arrangement is energetic and repetitive, characteristic of video game music, with a brief melodic shift in the middle section before returning to the main theme and ending with a final flourish.",
+ "seed": 1201,
+ "lyrics": "[Instrumental]",
+ "bpm": 150,
+ "duration": 80.0,
+ "keyscale": "A major",
+ "timesignature": "4",
+ "vocal_language": "hi",
+ "lm_seed": 3493432212,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

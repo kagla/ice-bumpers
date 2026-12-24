@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and upbeat instrumental track driven by a boogie-woogie piano and a walking bassline. A lively horn section, featuring saxophones and trumpets, plays a catchy, syncopated melody in unison, giving the piece a distinct big band or swing feel. The arrangement is supported by a swinging drum kit and subtle hand claps, maintaining a high-energy, fun, and playful mood throughout. The track concludes with a definitive final chord and cymbal crash.",
+ "seed": 6822,
+ "lyrics": "[Instrumental]",
+ "bpm": 172,
+ "duration": 80.0,
+ "keyscale": "C major",
+ "timesignature": "4",
+ "vocal_language": "az",
+ "lm_seed": 2865386915,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

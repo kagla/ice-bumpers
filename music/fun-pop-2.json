@@ -1,0 +1,18 @@
+{
+ "caption": "A bright and cheerful ukulele-led instrumental track with an overwhelmingly positive and playful mood. The arrangement is built around crisp, strummed ukulele chords providing a rhythmic foundation, complemented by a catchy whistled melody that serves as the main hook. A simple bass line provides harmonic support while light percussion, including shakers and hand claps, maintains a steady, upbeat tempo. The song cycles through its sections with consistent energy before ending on a final chord followed by an unexpected dial tone sound effect at the very end.",
+ "seed": 6822,
+ "lyrics": "[Instrumental]",
+ "bpm": 140,
+ "duration": 80.0,
+ "keyscale": "G major",
+ "timesignature": "4",
+ "vocal_language": "az",
+ "lm_seed": 2934756687,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

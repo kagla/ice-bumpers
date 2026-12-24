@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and upbeat instrumental track driven by a boogie-woogie piano and a twangy surf rock electric guitar. The arrangement is built on a tight, driving rhythm section featuring a walking bassline and a crisp drum kit. The piano lays down a rollicking, catchy riff while the guitar plays a memorable, melodic lead line that defines the main theme. The song alternates between this main theme and a more chordal, anthemic section, maintaining a high-energy, fun, and slightly retro feel throughout before coming to an abrupt, clean stop.",
+ "seed": 7733,
+ "lyrics": "[Instrumental]",
+ "bpm": 172,
+ "duration": 80.0,
+ "keyscale": "G major",
+ "timesignature": "4",
+ "vocal_language": "uk",
+ "lm_seed": 3866577442,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

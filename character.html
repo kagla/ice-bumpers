@@ -1,0 +1,15 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>캐릭터 확인</title><style>body{margin:0;overflow:hidden;background:#dfe7ee}</style><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from 'three'; import { Sledder } from './src/racer.js'; import { KINDS, ALL_IDS as KIND_IDS } from './src/kinds.js';
+const r = new THREE.WebGLRenderer({ canvas: c, antialias: true }); r.setPixelRatio(devicePixelRatio); r.shadowMap.enabled = true; r.toneMapping = THREE.NeutralToneMapping;
+const sc = new THREE.Scene(); sc.background = new THREE.Color('#dfe7ee'); const cam = new THREE.PerspectiveCamera(24, 1, .1, 100);
+sc.add(new THREE.HemisphereLight('#dcebff', '#e8dccf', 2.1)); const sun = new THREE.DirectionalLight('#fff1dc', 2.6); sun.position.set(-3, 5, 4); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -.0006; sun.shadow.normalBias = .03; sc.add(sun);
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#f4f8fc' })); floor.receiveShadow = true; floor.position.y=-.02; sc.add(floor);
+const q = new URLSearchParams(location.search), t0 = performance.now(), around = q.get('around'), list = (around ? [0, 1.57, 3.14, 4.71].map(() => around) : KIND_IDS).map((k, i) => { const a = +(q.get('turn') ?? 0), s = new Sledder(k, KINDS[k].sled); s.root.position.x = around ? (i - 1.5) * 2.5 : (i - 3) * 2.35; s.root.rotation.y = a + (around ? i * Math.PI / 2 : 0); sc.add(s.root); return s; });
+window.info = { build: Math.round(performance.now() - t0) };
+const size = () => { r.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.fov = 2 * Math.atan(Math.tan(.21) * Math.max(1, 1.9 / cam.aspect)) * 57.3; cam.updateProjectionMatrix(); }; onresize = size; size();
+const one = q.get('one'); if (one) { list.forEach((s, i) => { s.root.visible = i == one; s.root.position.x = 0; }); }
+cam.position.set(0, 1.5, one ? 6.5 : around ? 10.5 : 16.5); cam.lookAt(0, .85, 0);
+const st = q.get('air') ? { steer: .5, vd: 3, air: true, airT: .3, stun: 0, v: 24, trick: q.get('trick') ? .25 : 0, trickLen: .5, flip: +(q.get('trick') ?? 0), rush: 1, boost: 1 } : null; let last = 0;
+r.setAnimationLoop((t) => { t /= 1000; const dt = Math.min(.05, t - last); last = t; list.forEach((s) => s.update(dt, t, st)); r.render(sc, cam); window.info.tri = r.info.render.triangles; });
+</script></html>

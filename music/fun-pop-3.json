@@ -1,0 +1,18 @@
+{
+ "caption": "A bright and cheerful ukulele-led instrumental track driven by a catchy, whistled melody. The arrangement is built on a foundation of briskly strummed ukulele chords, a simple, supportive bassline, and a light, steady drum beat accented with hand claps. The whistled hook, often doubled by a glockenspiel or a synthesized whistle, carries the main theme with a playful and carefree energy. The song follows a classic pop structure with distinct verse and chorus sections, maintaining an overwhelmingly positive and upbeat mood throughout, making it feel like a jingle or music for children's content.",
+ "seed": 7733,
+ "lyrics": "[Instrumental]",
+ "bpm": 140,
+ "duration": 80.0,
+ "keyscale": "D major",
+ "timesignature": "4",
+ "vocal_language": "az",
+ "lm_seed": 1320351046,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

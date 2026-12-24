@@ -1,0 +1,25 @@
+{
+  "race-3": {
+    "length": 66.97704,
+    "bpm": 171.98,
+    "from": "fun-boogie-2",
+    "label": "\uc5b8\ub355 \uc704 \ub85c\ud070\ub864"
+  },
+  "race-1": {
+    "length": 55.49117,
+    "bpm": 172.98,
+    "from": "fun-boogie",
+    "label": "\ub208\ubc2d \ubd80\uae30"
+  },
+  "race-2": {
+    "length": 67.36879,
+    "bpm": 170.98,
+    "from": "fun-surf",
+    "label": "\uc53d\uc53d \uc11c\ud551"
+  },
+  "title": {
+    "length": 28.65312,
+    "bpm": 134.0,
+    "from": "menu-ska-2"
+  }
+}

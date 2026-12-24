@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and frantic electro-swing track driven by a virtuosic, fast-paced accordion melody and a walking upright bassline. The rhythm is propelled by a driving swing drum beat with prominent hi-hats and snare hits. The arrangement is dense and lively, featuring call-and-response sections between the accordion and other instruments, including a brief, playful saxophone feature. The track includes short, rhythmic vocal samples and turntable-style scratches, adding a modern, sample-based texture to the traditional European folk-inspired soundscape.",
+ "seed": 1259,
+ "lyrics": "[Instrumental]",
+ "bpm": 132,
+ "duration": 80.0,
+ "keyscale": "E major",
+ "timesignature": "4",
+ "vocal_language": "fr",
+ "lm_seed": 447701191,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

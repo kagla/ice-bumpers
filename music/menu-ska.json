@@ -1,0 +1,18 @@
+{
+ "caption": "An upbeat and playful instrumental track with a strong chiptune and video game music influence. The arrangement is built around a bright, synthesized brass section playing a catchy, memorable melody, supported by a simple synth bassline and a crisp, programmed drum machine beat. A sparkling glockenspiel-like synth provides melodic accents and arpeggios throughout. The song progresses through distinct sections, including a more harmonically rich bridge and a triumphant, fanfare-like passage with layered synth brass. The overall mood is cheerful, energetic, and nostalgic, reminiscent of a classic video game soundtrack.",
+ "seed": 1407,
+ "lyrics": "[Instrumental]",
+ "bpm": 134,
+ "duration": 80.0,
+ "keyscale": "D major",
+ "timesignature": "4",
+ "vocal_language": "az",
+ "lm_seed": 3412470169,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

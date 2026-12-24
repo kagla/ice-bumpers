@@ -1,0 +1,18 @@
+{
+ "caption": "An upbeat, instrumental chiptune track driven by a punchy, synthesized drum machine and a funky, melodic synth bassline. The main melody is carried by a bright, slightly bit-crushed synth lead, reminiscent of classic 8-bit video game soundtracks. The arrangement is layered with supporting synth chords and arpeggiated textures, creating a full and energetic soundscape. The structure follows a classic pop format with distinct sections, maintaining a consistent, danceable groove throughout before ending abruptly.",
+ "seed": 1370,
+ "lyrics": "[Instrumental]",
+ "bpm": 118,
+ "duration": 80.0,
+ "keyscale": "F major",
+ "timesignature": "4",
+ "vocal_language": "zh",
+ "lm_seed": 22359476,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

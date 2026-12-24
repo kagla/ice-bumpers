@@ -1,0 +1,18 @@
+{
+ "caption": "A light and whimsical instrumental piece featuring a playful, staccato marimba melody as the centerpiece. A gentle shaker provides a steady, rhythmic pulse, soon joined by a warm, plucked upright bass and a simple piano accompaniment playing chords and counter-melodies. The arrangement builds with the addition of a woodblock-like percussion and a brief, charming glockenspiel melody in the middle section. The overall mood is cheerful, innocent, and reminiscent of a children's lullaby or a cozy video game soundtrack, with a clean and bright production style.",
+ "seed": 311,
+ "lyrics": "[Instrumental]",
+ "bpm": 104,
+ "duration": 60.0,
+ "keyscale": "F major",
+ "timesignature": "4",
+ "vocal_language": "uk",
+ "lm_seed": 417472761,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

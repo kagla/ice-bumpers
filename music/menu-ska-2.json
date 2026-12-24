@@ -1,0 +1,18 @@
+{
+ "caption": "An upbeat and playful instrumental track with a strong chiptune and video game music influence. The arrangement is built around a bouncy, synthesized bassline and a crisp drum machine beat. A bright, synthesized flute carries the main melody with a catchy, staccato phrasing, while a synthesized ukulele or mandolin provides rhythmic chordal accompaniment. The track follows a clear structure with distinct melodic sections, including a more harmonically complex bridge, before reprising the main theme and ending on a final, definitive chord.",
+ "seed": 6822,
+ "lyrics": "[Instrumental]",
+ "bpm": 134,
+ "duration": 80.0,
+ "keyscale": "C major",
+ "timesignature": "4",
+ "vocal_language": "ca",
+ "lm_seed": 2954718618,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.work/
+tmp/
+music/*.wav
+music/_*
+deploy/
+tmp-dist/

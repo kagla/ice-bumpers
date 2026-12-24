@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and upbeat instrumental surf rock track driven by a twangy, reverb-drenched lead guitar playing a catchy, memorable melody. A solid rhythm section of a punchy bass guitar and a driving acoustic drum kit provides a powerful, straightforward groove. The arrangement is dynamic, featuring distinct sections that build in intensity, including a brief breakdown where the bass and drums take the lead before the full band crashes back in. The overall mood is fun, fun, and reminiscent of classic spy movie or surf movie soundtracks.",
+ "seed": 1222,
+ "lyrics": "[Instrumental]",
+ "bpm": 166,
+ "duration": 80.0,
+ "keyscale": "F major",
+ "timesignature": "4",
+ "vocal_language": "fr",
+ "lm_seed": 949314225,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

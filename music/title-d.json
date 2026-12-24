@@ -1,0 +1,18 @@
+{
+ "caption": "A bright and cheerful instrumental track driven by a playful, looping marimba melody. A simple, clean drum machine provides a steady, upbeat rhythm with a light kick and clap sound. A subtle synth bass underpins the harmony, following the root notes of the marimba's catchy pattern. The arrangement is clean and repetitive, creating a lighthearted and positive atmosphere suitable for background music.",
+ "seed": 2024,
+ "lyrics": "[Instrumental]",
+ "bpm": 110,
+ "duration": 75.0,
+ "keyscale": "A major",
+ "timesignature": "4",
+ "vocal_language": "uk",
+ "lm_seed": 2611940710,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

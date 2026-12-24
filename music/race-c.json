@@ -1,0 +1,18 @@
+{
+ "caption": "An upbeat and playful instrumental track driven by a bouncy ukulele rhythm and a simple drum machine beat with prominent hand claps. A quirky slide whistle carries the main melody, punctuated by cartoonish sound effects like a springy boing and a slide whistle fall. The arrangement builds with the introduction of a clean electric guitar playing melodic fills before transitioning into a brief bridge section featuring strummed acoustic guitar chords. The overall mood is cheerful, lighthearted, and perfectly suited for children's content or a fun, energetic scene.",
+ "seed": 4242,
+ "lyrics": "[Instrumental]",
+ "bpm": 156,
+ "duration": 80.0,
+ "keyscale": "C major",
+ "timesignature": "4",
+ "vocal_language": "ja",
+ "lm_seed": 3395521056,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

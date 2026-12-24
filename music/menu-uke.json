@@ -1,0 +1,18 @@
+{
+ "caption": "A bright and cheerful instrumental track driven by a catchy, whistled melody that serves as the main hook. The arrangement is built on a foundation of a clean, plucky ukulele, a simple synth bassline, and a straightforward drum machine beat. The production is very clean and polished, creating an overwhelmingly positive and lighthearted atmosphere. The song follows a repetitive and memorable structure, with the whistled theme recurring throughout, making it feel like upbeat background music for children's content or corporate media.",
+ "seed": 1296,
+ "lyrics": "[Instrumental]",
+ "bpm": 128,
+ "duration": 80.0,
+ "keyscale": "G major",
+ "timesignature": "4",
+ "vocal_language": "hi",
+ "lm_seed": 4202739309,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}
