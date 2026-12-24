@@ -1,0 +1,18 @@
+{
+ "caption": "An energetic and upbeat instrumental track driven by a bright, twangy surf-rock style electric guitar playing a catchy, repetitive riff. A solid bass guitar and a driving acoustic drum kit provide a powerful, danceable rhythm section. The arrangement is punctuated by a lively brass section, likely featuring trumpets and trombones, which adds powerful stabs and melodic flourishes, giving the track a festive, almost mariachi-like feel. The song maintains a high-energy level throughout, with a brief instrumental break before a final, conclusive chord.",
+ "seed": 2718,
+ "lyrics": "[Instrumental]",
+ "bpm": 164,
+ "duration": 80.0,
+ "keyscale": "C major",
+ "timesignature": "4",
+ "vocal_language": "en",
+ "lm_seed": 3871965823,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

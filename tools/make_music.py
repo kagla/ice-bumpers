@@ -5,36 +5,16 @@ from pathlib import Path
 
 ACE = Path(os.environ.get("ACE_STEP_DIR") or Path(__file__).resolve().parents[2] / "ACE-Step-Studio")
 OUT = Path(__file__).resolve().parent.parent / "music"
-RACE = ("Playful, high-energy winter sled race theme for a cartoon racing video game. Bouncy ukulele and accordion riff, bright glockenspiel and marimba lead melody, "
-        "sleigh bells on every beat, slap bass, punchy brass stabs, tight driving drums with claps, joyful and catchy, steady tempo from the first bar, no intro, no fade out, clean mix, instrumental")
-TITLE = ("Cozy cheerful winter lodge theme for a cartoon video game menu. Pizzicato strings, soft glockenspiel melody, warm clarinet, gentle ukulele strumming, light sleigh bells, "
-         "brushed drums, upright bass, relaxed and cute, steady tempo from the first bar, no intro, no fade out, clean mix, instrumental")
-LOUNGE = ("Looping background music for a cute snowy video game menu screen. The same simple catchy 8-bar glockenspiel and pizzicato melody repeats over and over, bouncy ukulele chords, "
-          "soft sleigh bells, light shaker and upright bass groove, constant volume, constant arrangement, warm, cheerful, relaxed, metronomic tempo, no intro, no build-up, no breakdown, no fade out, instrumental")
-# 경쾌한 곡 후보. 끝말(LOOP)은 처음부터 끝까지 같은 세기로 신나게 이어지게 합니다.
+# 끝말(LOOP)은 처음부터 끝까지 같은 세기로 신나게 이어지게 합니다.
 LOOP = ", major key, very happy and energetic, strong catchy hook melody, full arrangement from the very first bar, constant high energy, no intro, no breakdown, no fade out, bright punchy clean mix, instrumental video game music"
-HAPPY = {
-    "fun-ska": ("Super upbeat ska race theme, bouncy offbeat guitar skanks, bright trumpet and trombone section playing a joyful hook, walking bass, fast tight drums, hand claps, sleigh bells", 164),
-    "fun-kart": ("Exciting cartoon kart racing theme, funky slap bass, bright brass stabs, playful synth lead and xylophone doubling a cheerful hook, driving four on the floor drums with claps, sleigh bells", 158),
-    "fun-boogie": ("Joyful 1950s rock and roll boogie, pounding boogie-woogie piano, twangy guitar, honking saxophone hook, slapping upright bass, swinging fast drums, hand claps, jingle bells", 172),
-    "fun-polka": ("Hilarious fast cartoon polka, accordion and clarinet playing a silly joyful melody, oom-pah tuba, snare brushes, xylophone runs, woodblock, slide whistle, sleigh bells", 150),
-    "fun-pop": ("Sunny happy clap-along pop, cheerful whistling melody, strummed ukulele, bright piano chords, stomps and hand claps on every beat, glockenspiel, bouncy bass, tambourine", 140),
-    "fun-chip": ("Bright cheerful arcade racing tune, sparkling synth lead melody, bouncy octave bass, crisp dance drums with claps, bells and marimba, happy J-pop chords", 168),
-    "fun-surf": ("Playful surf rock sled chase, twangy reverb guitar playing a happy major melody, driving tom drums, organ stabs, hand claps, jingle bells, party mood", 166),
-    "fun-swing": ("Hot electro swing party, muted trumpet and clarinet playing a cheeky happy riff, gypsy jazz guitar, slap bass, four on the floor kick with claps, piano stabs", 132),
-    "menu-uke": ("Bouncy cheerful menu theme, happy whistling and glockenspiel melody, strummed ukulele, finger snaps and claps, light snappy drums, playful bass, sleigh bells", 128),
-    "menu-toy": ("Playful toy orchestra march, xylophone and pizzicato strings bouncing on a merry melody, piccolo, light snare, tuba, sleigh bells, cheerful snowy village festival", 126),
-    "menu-funk": ("Light happy funk for a cute game menu, clean guitar chops, marimba and flute hook, claps, groovy bass, tambourine, smiling mood", 118),
-    "menu-ska": ("Easygoing cheerful ska for a cute game menu, offbeat ukulele, warm trumpet hook, melodica, bouncy bass, snappy drums, sleigh bells", 134),
-}
-SONGS = {
-    **{n: (c + LOOP, bpm, 80, 1000 + i * 37) for i, (n, (c, bpm)) in enumerate(HAPPY.items())},
-    # 점수가 좋았던 스타일을 다른 번호로 더 뽑은 것
-    **{f"{n}-{k}": (HAPPY[n][0] + LOOP, HAPPY[n][1], 80, 5000 + k * 911) for n in ("fun-boogie", "fun-surf", "fun-pop", "menu-ska") for k in (2, 3)},
-    **{f"fun-ska-{k}": (HAPPY["fun-ska"][0] + LOOP, 160, 80, 7000 + k) for k in (2, 3)},
-    "race-a": (RACE, 150, 80, 1201), "race-b": (RACE, 150, 80, 7788), "race-c": (RACE, 156, 80, 4242),
-    "title-a": (TITLE, 104, 60, 311), "title-b": (TITLE, 104, 60, 9091),
-    **{f"title-{n}": (LOUNGE, bpm, 75, seed) for n, bpm, seed in [("c", 110, 51), ("d", 110, 2024), ("e", 116, 777), ("f", 100, 6)]},
+MENU = ", major key, cheerful and cute, simple catchy repeating hook, constant volume and arrangement, no intro, no breakdown, no fade out, warm clean mix, instrumental video game menu music"
+SONGS = {  # 이름: (설명, 빠르기, 길이(초), 번호)
+    "ice-brass": ("Goofy cartoon bumper battle theme, bouncy tuba and trombone oom-pah, cheeky trumpet hook, xylophone runs, big drums with claps, sleigh bells, party game mood" + LOOP, 156, 80, 421),
+    "ice-funk": ("Funky party game battle music, slap bass, wah guitar, bright brass stabs, marimba hook, tight drums with claps and cowbell, playful and mischievous, sleigh bells" + LOOP, 138, 80, 933),
+    "ice-polka": ("Wild fast cartoon polka brawl, accordion and clarinet trading a silly joyful melody, tuba bass, snare rolls, woodblock, slide whistle accents, claps" + LOOP, 160, 80, 1377),
+    "ice-rock": ("Happy surf rock party battle, twangy guitar playing a bouncy major melody, driving toms, organ stabs, hand claps, jingle bells" + LOOP, 164, 80, 2718),
+    "ice-menu": ("Cute polar village tune, pizzicato strings and glockenspiel hook, bouncy ukulele, bassoon answers, finger snaps, light snappy drums, sleigh bells" + MENU, 124, 75, 64),
+    "ice-menu-2": ("Playful penguin parade, marimba and flute hook over a walking tuba, soft brushes, triangle, claps, sleigh bells" + MENU, 120, 75, 818),
 }
 for name in sys.argv[1:] or SONGS:
     caption, bpm, seconds, seed = SONGS[name]

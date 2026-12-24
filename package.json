@@ -1,12 +1,12 @@
 {
-  "name": "snow-sled-race",
+  "name": "ice-bumpers",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1 --port 5188 --strictPort",
+    "dev": "vite --host 127.0.0.1 --port 5210 --strictPort",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1 --port 5189 --strictPort",
+    "preview": "vite preview --host 127.0.0.1 --port 5211 --strictPort",
     "test": "node --test \"tests/**/*.test.js\""
   },
   "dependencies": {

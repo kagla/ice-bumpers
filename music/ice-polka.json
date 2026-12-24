@@ -1,0 +1,18 @@
+{
+ "caption": "A playful and whimsical instrumental piece driven by a bouncy, staccato accordion melody and a tuba providing a classic oom-pah bassline. A bright clarinet weaves in and out with playful counter-melodies and flourishes, creating a sound reminiscent of a European folk waltz or a circus theme. The arrangement is energetic and cheerful, with a brief, slightly more dramatic minor-key section before returning to the main upbeat theme and concluding with a sharp, definitive final chord.",
+ "seed": 1377,
+ "lyrics": "[Instrumental]",
+ "bpm": 160,
+ "duration": 80.0,
+ "keyscale": "F major",
+ "timesignature": "4",
+ "vocal_language": "unknown",
+ "lm_seed": 3636973376,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

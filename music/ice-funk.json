@@ -1,0 +1,18 @@
+{
+ "caption": "An upbeat, funky instrumental track driven by a tight, groovy rhythm section of a punchy bass guitar and crisp drums. The main melodic hook is carried by a bright, percussive marimba-like synth, complemented by clean, rhythmic electric guitar chords and fills. The arrangement builds with layers of synth brass stabs and a brief, melodic guitar lead. A short breakdown features a playful synth glissando before the track returns to its infectious central groove, eventually fading out with the main melodic hook.",
+ "seed": 933,
+ "lyrics": "[Instrumental]",
+ "bpm": 138,
+ "duration": 80.0,
+ "keyscale": "C minor",
+ "timesignature": "4",
+ "vocal_language": "en",
+ "lm_seed": 3859093964,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

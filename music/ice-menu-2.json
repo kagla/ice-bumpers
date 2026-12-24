@@ -1,0 +1,18 @@
+{
+ "caption": "A cheerful and playful instrumental piece driven by a bright, synthesized marimba melody and a simple, bouncy synth bassline. A light drum machine provides a steady, unobtrusive beat while a synthesized flute or recorder carries a sweet, melodic counterpoint. The arrangement is clean and digital, with a lighthearted and innocent mood reminiscent of children's music or a simple video game soundtrack. The structure is repetitive and catchy, maintaining an upbeat and happy energy throughout.",
+ "seed": 818,
+ "lyrics": "[Instrumental]",
+ "bpm": 120,
+ "duration": 75.0,
+ "keyscale": "F major",
+ "timesignature": "4",
+ "vocal_language": "zh",
+ "lm_seed": 1067340318,
+ "inference_steps": 8,
+ "solver": "euler",
+ "lm_mode": "generate",
+ "output_format": "wav16",
+ "task_type": "text2music",
+ "synth_model": "acestep-v15-turbo-Q8_0.gguf",
+ "lm_model": "acestep-5Hz-lm-4B-Q8_0.gguf"
+}

@@ -1,25 +1,19 @@
 {
-  "race-3": {
-    "length": 66.97704,
-    "bpm": 171.98,
-    "from": "fun-boogie-2",
-    "label": "\uc5b8\ub355 \uc704 \ub85c\ud070\ub864"
-  },
   "race-1": {
-    "length": 55.49117,
-    "bpm": 172.98,
-    "from": "fun-boogie",
-    "label": "\ub208\ubc2d \ubd80\uae30"
+    "length": 59.25908,
+    "bpm": 162.0,
+    "from": "ice-polka",
+    "label": "\uaf48\ub2f9 \ud3f4\uce74"
   },
   "race-2": {
-    "length": 67.36879,
-    "bpm": 170.98,
-    "from": "fun-surf",
-    "label": "\uc53d\uc53d \uc11c\ud551"
+    "length": 64.3911,
+    "bpm": 163.98,
+    "from": "ice-rock",
+    "label": "\ubbf8\ub04c\ubbf8\ub04c \ub85c\ud070\ub864"
   },
   "title": {
-    "length": 28.65312,
-    "bpm": 134.0,
-    "from": "menu-ska-2"
+    "length": 29.99998,
+    "bpm": 128.02,
+    "from": "menu-uke"
   }
 }
