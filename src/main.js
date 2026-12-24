@@ -16,7 +16,7 @@ const LANE = [2, 0, 4, 1, 5, 3];
 const clock = (t) => `${Math.floor(t / 60)}:${String((Math.floor(t * 10) / 10 % 60).toFixed(1)).padStart(4, '0')}`;
 
 await new Promise((r) => requestAnimationFrame(() => setTimeout(r, 0)));
-try { await Promise.race([document.fonts.load('40px "Bagel Fat One"', '출발도착'), new Promise((r) => setTimeout(r, 2500))]); } catch { /* 글꼴이 없으면 기본 글꼴 */ }
+try { await Promise.race([document.fonts.load('40px "Bagel Fat One"', '출발도착 길을 만드는 중'), new Promise((r) => setTimeout(r, 2500))]); } catch { /* 글꼴이 없으면 기본 글꼴 */ }
 
 const renderer = new THREE.WebGLRenderer({ canvas: $('view'), antialias: true, powerPreference: 'high-performance' });
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.0;
